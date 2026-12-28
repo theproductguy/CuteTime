@@ -696,7 +696,7 @@
 
 	**********************************************************************************/
 	function get_object_text(obj) {
-		return obj.text();
+		return $.trim(obj.text());
 	}
 
 })(jQuery);
